@@ -1,0 +1,4 @@
+{
+    "cmake.sourceDirectory": "/home/lss/mycode/cluster_server",
+    "cmake.buildDirectory": "${workspaceFolder}/build"
+}
